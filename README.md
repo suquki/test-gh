@@ -3,6 +3,12 @@
 # Modification
 Initialized a git repository in temporary memory.
 
+# Token commands:
+git config --global credential.helper store
+git credential-cache exit   # Clears the temporary cache
+# OR
+rm ~/.git-credentials        # Deletes the permanent file
+
 ## Getting started
 
 To make it easy for you to get started with GitLab, here's a list of recommended next steps.
