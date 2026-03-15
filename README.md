@@ -1,6 +1,7 @@
 # penguin
 
-
+# Modification
+Initialized a git repository in temporary memory.
 
 ## Getting started
 
